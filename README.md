@@ -10,9 +10,9 @@ The logarithm of the minimum number of landmarks needed to resolve all edges of 
 
 ## High-distance variable-length codes
 
-The maximum code size is 3 for binary words of length at most 12 and minimum Levenshtein distance 11. For ternary words, the maximum sizes are 4, 8, and 7 at the respective pairs of maximum length and minimum distance $(10,9)$, $(8,6)$, and $(9,7)$. The first two results follow from a coordinate-counting bound. The remaining results have explicit constructions and independently reproducible exhaustive proofs of optimality.
+The maximum code sizes are exactly 3 for binary words of length at most 12 and minimum Levenshtein distance 11, and exactly 4 for ternary words of length at most 10 and minimum distance 9. Both follow from a general coordinate-counting bound. The checker verifies the constructions and the numerical hypotheses of the proof.
 
-[Proofs and reproducibility instructions](variable-length-edit-codes.md)
+[Proof](variable-length-edit-codes.md) · [Witness checker](verify_edit_codes.py)
 
 ## Binary deletion-correcting codes
 
@@ -27,5 +27,5 @@ These are AI-assisted research notes produced with Codex and independently check
 ## 中文概览
 
 - **网络定位。** 超立方体的距离报告如果只保留分布，区分全部顶点或全部边需要的最少地标数均为 $\exp(\Theta(d^{1/3}))$ 量级。一组稀疏地标即可同时完成两种识别任务。
-- **变长编辑码。** 四项公开基准的最优码字数分别确定为 3、4、8 和 7。码允许空串，单字符的插入、删除和替换等权计费。
+- **变长编辑码。** 两项公开基准的最优码字数分别确定为 3 和 4。证明适用于允许空串，并对单字符插入、删除和替换等权计费的模型。
 - **二元删除纠错码。** 确定了五项有限参数的精确最优值。其中，12 位码字在至多 3 次删除后仍能唯一译码时，最多可用 12 个码字。
